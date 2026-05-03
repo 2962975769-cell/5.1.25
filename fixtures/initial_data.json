@@ -1,0 +1,602 @@
+[
+  {
+    "model": "users.skill",
+    "pk": 1,
+    "fields": {
+      "name": "猫咪护理",
+      "description": "专业猫咪护理经验，包括喂食、清洁、玩耍等",
+      "icon": "cat"
+    }
+  },
+  {
+    "model": "users.skill",
+    "pk": 2,
+    "fields": {
+      "name": "遛猫达人",
+      "description": "有丰富的遛猫经验，了解猫咪行为习惯",
+      "icon": "walk"
+    }
+  },
+  {
+    "model": "users.skill",
+    "pk": 3,
+    "fields": {
+      "name": "寄养服务",
+      "description": "提供舒适的家庭寄养环境，24小时陪伴",
+      "icon": "home"
+    }
+  },
+  {
+    "model": "users.skill",
+    "pk": 4,
+    "fields": {
+      "name": "医疗陪护",
+      "description": "可陪同猫咪就医，了解基本医疗知识",
+      "icon": "heartbeat"
+    }
+  },
+  {
+    "model": "users.skill",
+    "pk": 5,
+    "fields": {
+      "name": "美容造型",
+      "description": "专业猫咪美容、剪毛、指甲修剪服务",
+      "icon": "scissors"
+    }
+  },
+  {
+    "model": "cats.catbreed",
+    "pk": 1,
+    "fields": {
+      "name": "英国短毛猫",
+      "origin": "英国",
+      "life_span": "12-16年",
+      "weight_range": "4-8kg",
+      "temperament": "温顺、安静、独立",
+      "care_tips": "定期梳理毛发，注意饮食控制"
+    }
+  },
+  {
+    "model": "cats.catbreed",
+    "pk": 2,
+    "fields": {
+      "name": "美国短毛猫",
+      "origin": "美国",
+      "life_span": "15-20年",
+      "weight_range": "3.6-6.8kg",
+      "temperament": "活泼、聪明、友好",
+      "care_tips": "需要充足的运动空间"
+    }
+  },
+  {
+    "model": "cats.catbreed",
+    "pk": 3,
+    "fields": {
+      "name": "暹罗猫",
+      "origin": "泰国",
+      "life_span": "15-20年",
+      "weight_range": "2.5-5.5kg",
+      "temperament": "活泼、聪明、好动",
+      "care_tips": "需要大量互动和陪伴"
+    }
+  },
+  {
+    "model": "cats.catbreed",
+    "pk": 4,
+    "fields": {
+      "name": "波斯猫",
+      "origin": "波斯",
+      "life_span": "12-17年",
+      "weight_range": "3.2-5.4kg",
+      "temperament": "安静、温和、依赖性强",
+      "care_tips": "每天梳理长毛，注意眼部清洁"
+    }
+  },
+  {
+    "model": "cats.catbreed",
+    "pk": 5,
+    "fields": {
+      "name": "布偶猫",
+      "origin": "美国",
+      "life_span": "12-17年",
+      "weight_range": "4.5-9kg",
+      "temperament": "温顺、安静、亲人",
+      "care_tips": "性格温顺，适合室内饲养"
+    }
+  },
+  {
+    "model": "cats.vaccinetype",
+    "pk": 1,
+    "fields": {
+      "name": "猫三联疫苗",
+      "description": "预防猫瘟、猫鼻支气管炎、猫杯状病毒",
+      "default_duration_months": 12,
+      "is_required": true
+    }
+  },
+  {
+    "model": "cats.vaccinetype",
+    "pk": 2,
+    "fields": {
+      "name": "狂犬疫苗",
+      "description": "预防狂犬病",
+      "default_duration_months": 12,
+      "is_required": true
+    }
+  },
+  {
+    "model": "cats.vaccinetype",
+    "pk": 3,
+    "fields": {
+      "name": "猫白血病疫苗",
+      "description": "预防猫白血病病毒",
+      "default_duration_months": 12,
+      "is_required": false
+    }
+  },
+  {
+    "model": "cats.foodtype",
+    "pk": 1,
+    "fields": {
+      "name": "皇家成猫粮",
+      "brand": "皇家",
+      "category": "dry",
+      "description": "适合成年猫的营养均衡猫粮",
+      "calories_per_100g": 385.0
+    }
+  },
+  {
+    "model": "cats.foodtype",
+    "pk": 2,
+    "fields": {
+      "name": "渴望六种鱼",
+      "brand": "渴望",
+      "category": "dry",
+      "description": "高蛋白质无谷猫粮",
+      "calories_per_100g": 415.0
+    }
+  },
+  {
+    "model": "cats.foodtype",
+    "pk": 3,
+    "fields": {
+      "name": "希尔斯处方粮",
+      "brand": "希尔斯",
+      "category": "dry",
+      "description": "特殊配方处方猫粮",
+      "calories_per_100g": 360.0
+    }
+  },
+  {
+    "model": "cats.medication",
+    "pk": 1,
+    "fields": {
+      "name": "体内驱虫药",
+      "brand": "拜耳",
+      "category": "deworming",
+      "description": "预防和治疗体内寄生虫"
+    }
+  },
+  {
+    "model": "cats.medication",
+    "pk": 2,
+    "fields": {
+      "name": "体外滴剂",
+      "brand": "福来恩",
+      "category": "deworming",
+      "description": "预防和治疗体外寄生虫"
+    }
+  },
+  {
+    "model": "services.servicetype",
+    "pk": 1,
+    "fields": {
+      "name": "遛猫服务",
+      "icon": "walk",
+      "description": "帮助猫咪户外活动，满足运动需求",
+      "default_duration_hours": 1.0,
+      "default_time_credit": 1.0,
+      "is_active": true,
+      "sort_order": 1
+    }
+  },
+  {
+    "model": "services.servicetype",
+    "pk": 2,
+    "fields": {
+      "name": "家庭寄养",
+      "icon": "home",
+      "description": "提供家庭式寄养服务，24小时陪伴",
+      "default_duration_hours": 24.0,
+      "default_time_credit": 5.0,
+      "is_active": true,
+      "sort_order": 2
+    }
+  },
+  {
+    "model": "services.servicetype",
+    "pk": 3,
+    "fields": {
+      "name": "上门喂食",
+      "icon": "food",
+      "description": "上门为猫咪喂食、换水、清理猫砂",
+      "default_duration_hours": 0.5,
+      "default_time_credit": 0.5,
+      "is_active": true,
+      "sort_order": 3
+    }
+  },
+  {
+    "model": "services.servicetype",
+    "pk": 4,
+    "fields": {
+      "name": "医疗陪护",
+      "icon": "hospital",
+      "description": "陪同猫咪就医，协助照顾",
+      "default_duration_hours": 2.0,
+      "default_time_credit": 2.0,
+      "is_active": true,
+      "sort_order": 4
+    }
+  },
+  {
+    "model": "services.servicetype",
+    "pk": 5,
+    "fields": {
+      "name": "美容护理",
+      "icon": "scissors",
+      "description": "猫咪美容、梳毛、剪指甲等护理服务",
+      "default_duration_hours": 1.5,
+      "default_time_credit": 1.5,
+      "is_active": true,
+      "sort_order": 5
+    }
+  },
+  {
+    "model": "ai_analysis.behaviortype",
+    "pk": 1,
+    "fields": {
+      "name": "睡觉",
+      "code": "sleeping",
+      "category": "activity",
+      "severity": "low",
+      "description": "猫咪正在睡觉或休息",
+      "requires_alert": false,
+      "icon": "moon",
+      "color": "#607D8B",
+      "sort_order": 1,
+      "is_active": true
+    }
+  },
+  {
+    "model": "ai_analysis.behaviortype",
+    "pk": 2,
+    "fields": {
+      "name": "休息",
+      "code": "resting",
+      "category": "activity",
+      "severity": "low",
+      "description": "猫咪正在放松休息",
+      "requires_alert": false,
+      "icon": "relax",
+      "color": "#9E9E9E",
+      "sort_order": 2,
+      "is_active": true
+    }
+  },
+  {
+    "model": "ai_analysis.behaviortype",
+    "pk": 3,
+    "fields": {
+      "name": "走路",
+      "code": "walking",
+      "category": "activity",
+      "severity": "low",
+      "description": "猫咪正在缓慢移动",
+      "requires_alert": false,
+      "icon": "walk",
+      "color": "#4CAF50",
+      "sort_order": 3,
+      "is_active": true
+    }
+  },
+  {
+    "model": "ai_analysis.behaviortype",
+    "pk": 4,
+    "fields": {
+      "name": "奔跑",
+      "code": "running",
+      "category": "activity",
+      "severity": "low",
+      "description": "猫咪正在快速移动",
+      "requires_alert": false,
+      "icon": "run",
+      "color": "#8BC34A",
+      "sort_order": 4,
+      "is_active": true
+    }
+  },
+  {
+    "model": "ai_analysis.behaviortype",
+    "pk": 5,
+    "fields": {
+      "name": "玩耍",
+      "code": "playing",
+      "category": "activity",
+      "severity": "low",
+      "description": "猫咪正在活跃玩耍",
+      "requires_alert": false,
+      "icon": "play",
+      "color": "#FFC107",
+      "sort_order": 5,
+      "is_active": true
+    }
+  },
+  {
+    "model": "ai_analysis.behaviortype",
+    "pk": 6,
+    "fields": {
+      "name": "进食",
+      "code": "eating",
+      "category": "activity",
+      "severity": "low",
+      "description": "猫咪正在进食",
+      "requires_alert": false,
+      "icon": "food",
+      "color": "#FF9800",
+      "sort_order": 6,
+      "is_active": true
+    }
+  },
+  {
+    "model": "ai_analysis.behaviortype",
+    "pk": 7,
+    "fields": {
+      "name": "饮水",
+      "code": "drinking",
+      "category": "activity",
+      "severity": "low",
+      "description": "猫咪正在饮水",
+      "requires_alert": false,
+      "icon": "water",
+      "color": "#03A9F4",
+      "sort_order": 7,
+      "is_active": true
+    }
+  },
+  {
+    "model": "ai_analysis.behaviortype",
+    "pk": 8,
+    "fields": {
+      "name": "理毛",
+      "code": "grooming",
+      "category": "normal",
+      "severity": "low",
+      "description": "猫咪正在自我清洁",
+      "requires_alert": false,
+      "icon": "brush",
+      "color": "#E91E63",
+      "sort_order": 8,
+      "is_active": true
+    }
+  },
+  {
+    "model": "ai_analysis.behaviortype",
+    "pk": 9,
+    "fields": {
+      "name": "咕噜声",
+      "code": "purring",
+      "category": "emotion",
+      "severity": "low",
+      "description": "猫咪表示满足和放松",
+      "requires_alert": false,
+      "icon": "heart",
+      "color": "#F44336",
+      "sort_order": 9,
+      "is_active": true
+    }
+  },
+  {
+    "model": "ai_analysis.behaviortype",
+    "pk": 10,
+    "fields": {
+      "name": "摇尾巴",
+      "code": "tail_flicking",
+      "category": "emotion",
+      "severity": "medium",
+      "description": "猫咪可能感到烦躁或兴奋",
+      "alert_message": "检测到猫咪摇尾巴，请注意观察猫咪情绪状态",
+      "requires_alert": false,
+      "icon": "alert",
+      "color": "#FF5722",
+      "sort_order": 10,
+      "is_active": true
+    }
+  },
+  {
+    "model": "ai_analysis.behaviortype",
+    "pk": 11,
+    "fields": {
+      "name": "嘶嘶声",
+      "code": "hissing",
+      "category": "emotion",
+      "severity": "medium",
+      "description": "猫咪感到威胁或害怕",
+      "alert_message": "检测到猫咪发出嘶嘶声，可能处于紧张状态",
+      "requires_alert": true,
+      "icon": "warning",
+      "color": "#FF9800",
+      "sort_order": 11,
+      "is_active": true
+    }
+  },
+  {
+    "model": "ai_analysis.behaviortype",
+    "pk": 12,
+    "fields": {
+      "name": "躲藏",
+      "code": "hiding",
+      "category": "abnormal",
+      "severity": "medium",
+      "description": "猫咪长时间躲藏可能表示压力或不适",
+      "alert_message": "检测到猫咪长时间躲藏，请关注猫咪健康状况",
+      "requires_alert": true,
+      "icon": "hide",
+      "color": "#FFC107",
+      "sort_order": 12,
+      "is_active": true
+    }
+  },
+  {
+    "model": "ai_analysis.behaviortype",
+    "pk": 13,
+    "fields": {
+      "name": "过度理毛",
+      "code": "excessive_grooming",
+      "category": "abnormal",
+      "severity": "medium",
+      "description": "过度理毛可能表示皮肤问题或压力",
+      "alert_message": "检测到猫咪过度理毛，建议检查是否有皮肤问题",
+      "requires_alert": true,
+      "icon": "brush",
+      "color": "#FF9800",
+      "sort_order": 13,
+      "is_active": true
+    }
+  },
+  {
+    "model": "ai_analysis.behaviortype",
+    "pk": 14,
+    "fields": {
+      "name": "食欲不振",
+      "code": "loss_of_appetite",
+      "category": "abnormal",
+      "severity": "high",
+      "description": "长期食欲不振可能表示健康问题",
+      "alert_message": "检测到猫咪食欲不振，建议尽快咨询兽医",
+      "requires_alert": true,
+      "icon": "food",
+      "color": "#F44336",
+      "sort_order": 14,
+      "is_active": true
+    }
+  },
+  {
+    "model": "ai_analysis.behaviortype",
+    "pk": 15,
+    "fields": {
+      "name": "呕吐",
+      "code": "vomiting",
+      "category": "abnormal",
+      "severity": "high",
+      "description": "频繁呕吐需要关注",
+      "alert_message": "检测到猫咪呕吐，如频繁发生建议咨询兽医",
+      "requires_alert": true,
+      "icon": "warning",
+      "color": "#F44336",
+      "sort_order": 15,
+      "is_active": true
+    }
+  },
+  {
+    "model": "ai_analysis.behaviortype",
+    "pk": 16,
+    "fields": {
+      "name": "抽搐",
+      "code": "seizure",
+      "category": "abnormal",
+      "severity": "critical",
+      "description": "抽搐可能表示严重健康问题",
+      "alert_message": "紧急：检测到猫咪抽搐，请立即联系兽医！",
+      "requires_alert": true,
+      "icon": "emergency",
+      "color": "#D32F2F",
+      "sort_order": 16,
+      "is_active": true
+    }
+  },
+  {
+    "model": "time_bank.exchangeitem",
+    "pk": 1,
+    "fields": {
+      "name": "免费猫咪体检",
+      "category": "service",
+      "description": "合作宠物医院提供的免费基础体检一次",
+      "cost_hours": 10.0,
+      "stock": 20,
+      "max_per_user": 1,
+      "is_active": true,
+      "sort_order": 1
+    }
+  },
+  {
+    "model": "time_bank.exchangeitem",
+    "pk": 2,
+    "fields": {
+      "name": "猫咪零食礼包",
+      "category": "cat_supply",
+      "description": "包含多种优质猫咪零食的大礼包",
+      "cost_hours": 5.0,
+      "stock": 50,
+      "max_per_user": 2,
+      "is_active": true,
+      "sort_order": 2
+    }
+  },
+  {
+    "model": "time_bank.exchangeitem",
+    "pk": 3,
+    "fields": {
+      "name": "猫咪玩具套装",
+      "category": "cat_supply",
+      "description": "逗猫棒、猫薄荷玩具等5件套",
+      "cost_hours": 8.0,
+      "stock": 30,
+      "max_per_user": 1,
+      "is_active": true,
+      "sort_order": 3
+    }
+  },
+  {
+    "model": "time_bank.exchangeitem",
+    "pk": 4,
+    "fields": {
+      "name": "免费洗澡一次",
+      "category": "service",
+      "description": "合作宠物店提供的猫咪洗澡服务",
+      "cost_hours": 15.0,
+      "stock": 15,
+      "max_per_user": 1,
+      "is_active": true,
+      "sort_order": 4
+    }
+  },
+  {
+    "model": "time_bank.exchangeitem",
+    "pk": 5,
+    "fields": {
+      "name": "猫咪疫苗抵扣券",
+      "category": "voucher",
+      "description": "价值200元的疫苗接种抵扣券",
+      "cost_hours": 20.0,
+      "stock": 10,
+      "max_per_user": 1,
+      "is_active": true,
+      "sort_order": 5
+    }
+  },
+  {
+    "model": "time_bank.exchangeitem",
+    "pk": 6,
+    "fields": {
+      "name": "10小时时长积分",
+      "category": "other",
+      "description": "直接获得10小时时长积分",
+      "cost_hours": 12.0,
+      "stock": 999,
+      "max_per_user": 5,
+      "is_active": true,
+      "sort_order": 6
+    }
+  }
+]
